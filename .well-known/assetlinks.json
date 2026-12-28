@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.vishalvarade07_rudi.twa",
+        "sha256_cert_fingerprints": ["48:5E:FA:54:D3:4F:5A:D0:73:D0:1B:7F:7F:27:F6:58:37:C1:DB:84:AB:00:5C:6E:D9:DD:87:8E:C6:0C:F1:A2"]
+      }
+    }]
